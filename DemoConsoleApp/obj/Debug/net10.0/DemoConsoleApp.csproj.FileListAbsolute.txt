@@ -1,0 +1,14 @@
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\bin\Debug\net10.0\DemoConsoleApp.exe
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\bin\Debug\net10.0\DemoConsoleApp.deps.json
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\bin\Debug\net10.0\DemoConsoleApp.runtimeconfig.json
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\bin\Debug\net10.0\DemoConsoleApp.dll
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\bin\Debug\net10.0\DemoConsoleApp.pdb
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\obj\Debug\net10.0\DemoConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\obj\Debug\net10.0\DemoConsoleApp.AssemblyInfoInputs.cache
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\obj\Debug\net10.0\DemoConsoleApp.AssemblyInfo.cs
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\obj\Debug\net10.0\DemoConsoleApp.csproj.CoreCompileInputs.cache
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\obj\Debug\net10.0\DemoConsoleApp.dll
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\obj\Debug\net10.0\refint\DemoConsoleApp.dll
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\obj\Debug\net10.0\DemoConsoleApp.pdb
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\obj\Debug\net10.0\DemoConsoleApp.genruntimeconfig.cache
+C:\users\mikew\source\repos\DemoLab1\DemoConsoleApp\obj\Debug\net10.0\ref\DemoConsoleApp.dll

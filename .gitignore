@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio / VS Code settings
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.cache
+
+# Published output
+publish/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
